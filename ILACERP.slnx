@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ILACERP/ILACERP.Application/ILACERP.Application.csproj" />
+  <Project Path="ILACERP/ILACERP.Domain/ILACERP.Domain.csproj" />
+  <Project Path="ILACERP/ILACERP.Infrastructure/ILACERP.Infrastructure.csproj" />
+  <Project Path="ILACERP/ILACERP.WebAPI/ILACERP.WebAPI.csproj" />
+</Solution>
